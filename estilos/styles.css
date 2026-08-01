@@ -1,0 +1,45 @@
+selector {
+    propiedad:valor;
+}
+h1{
+    /*color: rgb (red, 0, 125);
+    color: rgba(104, 32, 100, 0.685);*/
+    color: #d9d9da;
+    background-color: rgb(125, 23, 165);
+    font-size: 50px;
+    font-family: "Google Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: <weight>;
+    font-style: normal;
+    text-align: center;
+    font-variation-settings:
+    "GRAD" 0;
+}
+
+h2{
+    color: #d9d9da;
+    background-color: rgb(125, 23, 165);
+    font-size: 33px;
+        font-family: "Google Sans", sans-serif;
+        font-optical-sizing: auto;
+        font-weight: <weight>;
+        font-style: normal;
+        font-variation-settings:
+        "GRAD" 0;
+}
+
+h3{
+        font-size: 20px;
+        color: #d9d9da;
+        background-color: rgb(125, 23, 165);
+        font-family: "Google Sans", sans-serif;
+        font-optical-sizing: auto;
+        font-weight: <weight>;
+        font-style: normal;
+        font-variation-settings:
+        "GRAD" 0;
+}
+
+
+
+
